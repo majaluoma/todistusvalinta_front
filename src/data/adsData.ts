@@ -39,7 +39,7 @@ export const BannerAdsMatriculation: AdsArray = [
   }*/,
   {
     id: "banner_3_4",
-    kuva: "Opin.fi_marras_2502x1256px_Nainen 3.png",
+    kuva: "Opin.fi_marras_1196x600px_Nainen.png",
     kuvaus: "Opin.fi ja opintoseteli -mainos. Avoimia opintoja korkeakouluista yhdessä paikassa",
     osoite:"opin.fi/fi",
     mainospalvelu:"custom"
