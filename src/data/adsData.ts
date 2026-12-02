@@ -23,10 +23,10 @@ export const BannerAdsVocational: AdsArray = [
 export const BannerAdsMatriculation: AdsArray = [
   {
     id: "banner_3_1",
-    kuva: 'black_week_2026.png',
+    kuva: 'hakuoppaat_2027_display.png',
     kuvaus: 'Valmennuskeskuksen mainos',
     osoite:
-      'valmennuskeskus.fi/black-week/?utm_source=todistusvalinta&utm_medium=display&utm_campaign=blackweek_2026',
+      'valmennuskeskus.fi/ilmaiset-palvelut/hakuoppaat/?utm_source=todistusvalinta&utm_medium=display&utm_campaign=hakuoppaat_2027',
     mainospalvelu: 'custom',
   }/*,
   {
