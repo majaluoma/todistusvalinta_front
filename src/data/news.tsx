@@ -1,10 +1,10 @@
-export const mainNews: React.ReactNode = (
+export const oldNews2: React.ReactNode = (
   <>
     Sivustolla toimitetaan huoltotöitä 5.12, pahoittelut häiriöstä.
   </>
 );
 
-export const mainNews2: React.ReactNode = (
+export const mainNews: React.ReactNode = (
   <>
     Kevään 2026 yhteishaun lopulliset pisterajat on nyt julkaistu sivustolla.
   </>
