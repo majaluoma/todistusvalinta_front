@@ -23,7 +23,7 @@ export const BannerAdsVocational: AdsArray = [
 export const BannerAdsMatriculation: AdsArray = [
   {
     id: "banner_3_1",
-    kuva: 'hakuoppaat_2027_display.png',
+    kuva: 'abikamppis_2026_2027.png',
     kuvaus: 'Valmennuskeskuksen mainos',
     osoite:
       'valmennuskeskus.fi/ilmaiset-palvelut/hakuoppaat/?utm_source=todistusvalinta&utm_medium=display&utm_campaign=hakuoppaat_2027',
